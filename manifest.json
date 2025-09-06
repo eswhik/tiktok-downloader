@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "TikTok Downloader",
+    "version": "1.0",
+    "description": "Descarga videos de TikTok con un modal automático",
+    "permissions": ["scripting", "tabs"],
+    "content_scripts": [
+      {
+        "matches": ["*://www.tiktok.com/*"],
+        "js": ["content.js"],
+        "css": ["modal.css"]
+      }
+    ]
+  }
+  
